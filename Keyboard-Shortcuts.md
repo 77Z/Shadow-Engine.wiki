@@ -4,7 +4,7 @@ Keyboard shortcuts are how you control a lot of Shadow Engine in the early days,
 
 ## Project browser:
 
-Nothing here yet ¯\_(ツ)_/¯
+Nothing here yet ¯\\_(ツ)_/¯
 
 ## Shadow Editor:
 
